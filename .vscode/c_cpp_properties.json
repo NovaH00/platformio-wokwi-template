@@ -8,8 +8,12 @@
         {
             "name": "PlatformIO",
             "includePath": [
-                "/home/nova/PlatformIO/hello-world/include",
-                "/home/nova/PlatformIO/hello-world/src",
+                "/home/nova/Playground/PlatformIO/platformio-wokwi-template/include",
+                "/home/nova/Playground/PlatformIO/platformio-wokwi-template/src",
+                "/home/nova/Playground/PlatformIO/platformio-wokwi-template/.pio/libdeps/esp32doit-devkit-v1/DallasTemperature",
+                "/home/nova/Playground/PlatformIO/platformio-wokwi-template/.pio/libdeps/esp32doit-devkit-v1/OneWire",
+                "/home/nova/Playground/PlatformIO/platformio-wokwi-template/.pio/libdeps/esp32doit-devkit-v1/DHT sensor library",
+                "/home/nova/Playground/PlatformIO/platformio-wokwi-template/.pio/libdeps/esp32doit-devkit-v1/Adafruit Unified Sensor",
                 "/home/nova/.platformio/packages/framework-arduinoespressif32/tools/sdk/esp32/include/newlib/platform_include",
                 "/home/nova/.platformio/packages/framework-arduinoespressif32/tools/sdk/esp32/include/freertos/include",
                 "/home/nova/.platformio/packages/framework-arduinoespressif32/tools/sdk/esp32/include/freertos/include/esp_additions/freertos",
@@ -244,8 +248,12 @@
             "browse": {
                 "limitSymbolsToIncludedHeaders": true,
                 "path": [
-                    "/home/nova/PlatformIO/hello-world/include",
-                    "/home/nova/PlatformIO/hello-world/src",
+                    "/home/nova/Playground/PlatformIO/platformio-wokwi-template/include",
+                    "/home/nova/Playground/PlatformIO/platformio-wokwi-template/src",
+                    "/home/nova/Playground/PlatformIO/platformio-wokwi-template/.pio/libdeps/esp32doit-devkit-v1/DallasTemperature",
+                    "/home/nova/Playground/PlatformIO/platformio-wokwi-template/.pio/libdeps/esp32doit-devkit-v1/OneWire",
+                    "/home/nova/Playground/PlatformIO/platformio-wokwi-template/.pio/libdeps/esp32doit-devkit-v1/DHT sensor library",
+                    "/home/nova/Playground/PlatformIO/platformio-wokwi-template/.pio/libdeps/esp32doit-devkit-v1/Adafruit Unified Sensor",
                     "/home/nova/.platformio/packages/framework-arduinoespressif32/tools/sdk/esp32/include/newlib/platform_include",
                     "/home/nova/.platformio/packages/framework-arduinoespressif32/tools/sdk/esp32/include/freertos/include",
                     "/home/nova/.platformio/packages/framework-arduinoespressif32/tools/sdk/esp32/include/freertos/include/esp_additions/freertos",
@@ -479,7 +487,7 @@
                 ]
             },
             "defines": [
-                "PLATFORMIO=60118",
+                "PLATFORMIO=60119",
                 "ARDUINO_ESP32_DEV",
                 "HAVE_CONFIG_H",
                 "MBEDTLS_CONFIG_FILE=\"mbedtls/esp_config.h\"",

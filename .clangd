@@ -1,0 +1,11 @@
+CompileFlags:
+  Remove:
+    - -mlongcalls
+    - -fstrict-volatile-bitfields
+    - -fno-tree-switch-conversion
+    - -mno-prologue-epilogue
+    - -mfix-esp32-erratum-76
+    - -Wno-frame-address
+    - -mforce-l32
+  Add:
+    - --target=xtensa-esp32-elf
